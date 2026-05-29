@@ -1,0 +1,6 @@
+{
+  "name": "StoryStream AI",
+  "description": "An AI-powered storyboard generator that designs visual scene sequences, direction notes, and dialogues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
